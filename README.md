@@ -13,7 +13,7 @@
 
 ## 💜 Sobre mim
 
-Sou **Igor Martins**, desenvolvedor full stack de Manaus. Construo desde aplicações web e mobile até **agentes de IA e sistemas multiagentes** (RAG, fine-tuning, LangGraph), além de projetos de **IoT com ESP32**. Gosto de transformar processos manuais em automações que realmente tiram trabalho das pessoas.
+Sou **Igor Martins**, engenheiro de Telecomunicações, desenvolvedor full stack. Construo desde aplicações web e mobile até **agentes de IA e sistemas multiagentes** (RAG, fine-tuning, LangGraph, Hermes Agent), além de projetos de **IoT com ESP32**. Gosto de transformar processos manuais em automações que realmente tiram trabalho das pessoas.
 
 Fora do código, sou **músico baixista e compositor** nas bandas **Capim na Palheta** e **Banda Rising** 🎸
 
