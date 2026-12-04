@@ -66,10 +66,3 @@ Baixista e compositor:
 
 - **Capim na Palheta**: [Spotify](https://open.spotify.com/intl-pt/artist/2E4VnvRsNP3qPjeV5wSRg8) · [Instagram](https://www.instagram.com/capimnapalheta/)
 - **Banda Rising**: [Instagram](https://www.instagram.com/risingbandoficial/)
-
-## 📊 Estatísticas
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=igorvitormartins&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igorvitormartins&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
