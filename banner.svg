@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200">
+  <style>
+    .name { font: bold 34px 'Courier New', monospace; fill: #f0e6ff; }
+    .role { font: bold 15px 'Courier New', monospace; fill: #c084fc; }
+    .stack { font: 13px 'Courier New', monospace; fill: #a5f3fc; }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .tw { animation: tw 2.4s ease-in-out infinite; }
+    .tw2 { animation: tw 3.1s ease-in-out infinite; }
+    @keyframes tw { 0%,100% { opacity: .9; } 50% { opacity: .2; } }
+    .float { animation: float 3s ease-in-out infinite; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+  </style>
+
+  <!-- fundo -->
+  <rect x="4" y="4" width="832" height="192" rx="14" fill="#140b24" stroke="#a855f7" stroke-width="3"/>
+
+  <!-- estrelas -->
+  <g fill="#e9d5ff">
+    <rect class="tw" x="40" y="30" width="3" height="3"/>
+    <rect class="tw2" x="300" y="22" width="3" height="3"/>
+    <rect class="tw" x="520" y="160" width="3" height="3"/>
+    <rect class="tw2" x="790" y="40" width="3" height="3"/>
+    <rect class="tw" x="700" y="170" width="3" height="3"/>
+    <rect class="tw2" x="90" y="168" width="3" height="3"/>
+    <rect class="tw" x="400" y="40" width="2" height="2"/>
+    <rect class="tw2" x="610" y="28" width="2" height="2"/>
+  </g>
+
+  <!-- robozinho em pixel art -->
+  <g class="float">
+    <g transform="translate(60,46)">
+      <!-- antena -->
+      <rect x="44" y="0" width="8" height="8" fill="#facc15"/>
+      <rect x="46" y="8" width="4" height="10" fill="#c4b5fd"/>
+      <!-- cabeça -->
+      <rect x="16" y="18" width="64" height="48" fill="#c4b5fd"/>
+      <rect x="22" y="24" width="52" height="36" fill="#1e1036"/>
+      <!-- olhos -->
+      <rect x="32" y="34" width="10" height="10" fill="#5eead4"/>
+      <rect x="54" y="34" width="10" height="10" fill="#5eead4"/>
+      <!-- boca -->
+      <rect x="38" y="50" width="20" height="4" fill="#f0abfc"/>
+      <!-- orelhas -->
+      <rect x="8" y="34" width="8" height="16" fill="#a78bfa"/>
+      <rect x="80" y="34" width="8" height="16" fill="#a78bfa"/>
+      <!-- corpo -->
+      <rect x="26" y="70" width="44" height="34" fill="#a78bfa"/>
+      <rect x="38" y="78" width="20" height="12" fill="#1e1036"/>
+      <rect x="42" y="82" width="4" height="4" fill="#facc15"/>
+      <rect x="50" y="82" width="4" height="4" fill="#5eead4"/>
+    </g>
+  </g>
+
+  <!-- mini terminal -->
+  <g transform="translate(180,62)">
+    <rect width="110" height="76" rx="4" fill="#0b0616" stroke="#7c3aed" stroke-width="2"/>
+    <rect x="10" y="14" width="40" height="5" fill="#22c55e"/>
+    <rect x="10" y="26" width="70" height="5" fill="#a78bfa"/>
+    <rect x="10" y="38" width="55" height="5" fill="#5eead4"/>
+    <rect x="10" y="50" width="30" height="5" fill="#f0abfc"/>
+    <rect class="blink" x="44" y="50" width="8" height="5" fill="#f0e6ff"/>
+  </g>
+
+  <!-- notas musicais -->
+  <g fill="#f0abfc" class="tw2">
+    <rect x="150" y="40" width="4" height="18"/><rect x="144" y="54" width="8" height="6"/><rect x="154" y="40" width="8" height="4"/>
+  </g>
+  <g fill="#facc15" class="tw">
+    <rect x="300" y="150" width="4" height="16"/><rect x="294" y="162" width="8" height="6"/>
+  </g>
+
+  <!-- textos -->
+  <text x="330" y="92" class="name">IGOR MARTINS</text>
+  <text x="332" y="122" class="role">Full Stack · Agentes de IA · IoT · Baixista</text>
+  <text x="332" y="150" class="stack">&gt; Next.js · Django · FastAPI · Node · LangGraph</text>
+  <rect class="blink" x="712" y="139" width="9" height="15" fill="#a5f3fc"/>
+</svg>
